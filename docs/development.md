@@ -15,7 +15,6 @@ go run ./cmd/newtab render config.example.yaml /tmp/page.html
 not installed.
 
 A `v*` tag builds the release: Linux binaries, both extension archives, `SHA256SUMS` and the
-`ghcr.io/eeegoloauq/newtab` image. The tag message is the release headline;
-[`contrib/release-install.md`](../contrib/release-install.md) is appended to it.
+`ghcr.io/eeegoloauq/newtab` image. The tag annotation supplies the release notes.
 
 [Rejected designs](design.md) · [Roadmap](../ROADMAP.md)
